@@ -44,8 +44,8 @@
   "author": "Jakub Freisler <jakub@frsource.org>",
   "license": "MIT",
   "devDependencies": {
-    "@frsource/eslint-config": "1.86.6",
-    "@frsource/prettier-config": "1.48.3",
+    "@frsource/eslint-config": "1.86.7",
+    "@frsource/prettier-config": "1.48.4",
     "@frsource/semantic-release-config": "1.117.11",
     "cpy-cli": "7.0.0",
     "eslint": "10.13.0",
