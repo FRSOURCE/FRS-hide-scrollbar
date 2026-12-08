@@ -48,15 +48,15 @@
     "@frsource/prettier-config": "1.48.4",
     "@frsource/semantic-release-config": "1.117.13",
     "cpy-cli": "7.0.0",
-    "eslint": "10.13.0",
-    "globals": "17.13.0",
+    "eslint": "10.16.0",
+    "globals": "17.15.0",
     "microbundle": "0.15.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.2",
     "rimraf": "6.1.4",
-    "sass": "1.105.2",
+    "sass": "1.108.2",
     "semantic-release": "25.0.9"
   },
-  "packageManager": "pnpm@12.14.0",
+  "packageManager": "pnpm@12.28.0",
   "publishConfig": {
     "access": "public"
   },
