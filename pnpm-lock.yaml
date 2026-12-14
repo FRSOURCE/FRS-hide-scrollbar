@@ -186,8 +186,8 @@ importers:
   .:
     devDependencies:
       '@frsource/eslint-config':
-        specifier: 1.86.7
-        version: 1.86.7(eslint@10.16.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)
+        specifier: 1.86.8
+        version: 1.86.8(eslint@10.16.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)
       '@frsource/prettier-config':
         specifier: 1.48.4
         version: 1.48.4(prettier@3.10.2)
@@ -773,8 +773,8 @@ packages:
     resolution: {integrity: sha512-IkO+/KEUvwbVpiURZg+P7zF74z5Jxe0UgJxVni+RtoHQ6IZieXaO02kmadomap/q+l6bc/jdPGGqTjhuZnuz1Q==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
-  '@frsource/eslint-config@1.86.7':
-    resolution: {integrity: sha512-cRyPepRkCtDuL0BcLqmbpOimWkacMDaoDX8mg5ZSDmU4btpiYxB5gDDlmRaTbsZIZ6OTq1eHARRXPLLLhGyDFw==}
+  '@frsource/eslint-config@1.86.8':
+    resolution: {integrity: sha512-5T1WyfKIrfN1k7SzY2KxxTCz70quXIysE6h1qpi2/9jooheRRo60YSs9E8E82amvsvfRwCuFqRbAP0LVQFVW+A==}
     peerDependencies:
       eslint: '>= 10'
       typescript: '>= 5.0.0'
@@ -1815,8 +1815,8 @@ packages:
     resolution: {integrity: sha512-/veY75JbMK4j1yjvuUxuVsiS/hr/4iHs9FTT6cgTexxdE0Ly/glccBAkloH/DofkjRbZU3bnoj38mOmhkZ0lHw==}
     engines: {node: '>=12'}
 
-  eslint-config-prettier@10.1.8:
-    resolution: {integrity: sha512-82GZUjRS0p/jganf6q1rEO25VSoHH0hKPCTrgillPjdI/3bgBhAE1QzHrHTizjpRvy6pGAvKjDJtk2pF9NDq8w==}
+  eslint-config-prettier@10.1.9:
+    resolution: {integrity: sha512-JnOR0K4u67CWOiSS3vaduGlLUWS32lGiyglMIV6AyvK9DBRpS+QhR2ESKaUe2eWGRsdVmrxy77yaOk2hzDa4Bg==}
     hasBin: true
     peerDependencies:
       eslint: '>=7.0.0'
@@ -2602,6 +2602,7 @@ packages:
   marked-terminal@7.3.0:
     resolution: {integrity: sha512-t4rBvPsHc57uE/2nJOLmMbZCQ4tgAccAED3ngXQqW6g+TxA488JzJ+FK3lQkzBQOI1mRV/r/Kq+1ZlJ4D0owQw==}
     engines: {node: '>=16.0.0'}
+    deprecated: Contains a bug, please upgrade to 7.3.1
     peerDependencies:
       marked: '>=1 <16'
 
@@ -4742,13 +4743,13 @@ snapshots:
       '@eslint/core': 1.2.1
       levn: 0.4.1
 
-  '@frsource/eslint-config@1.86.7(eslint@10.16.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)':
+  '@frsource/eslint-config@1.86.8(eslint@10.16.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)':
     dependencies:
       '@eslint/js': 10.0.1(eslint@10.16.0(supports-color@7.2.0))
       '@typescript-eslint/eslint-plugin': 8.73.0(@typescript-eslint/parser@8.73.0(eslint@10.16.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.16.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)
       '@typescript-eslint/parser': 8.73.0(eslint@10.16.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)
       eslint: 10.16.0(supports-color@7.2.0)
-      eslint-config-prettier: 10.1.8(eslint@10.16.0(supports-color@7.2.0))
+      eslint-config-prettier: 10.1.9(eslint@10.16.0(supports-color@7.2.0))
       globals: 17.15.0
       typescript: 6.0.3
       typescript-eslint: 8.73.0(eslint@10.16.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)
@@ -5992,7 +5993,7 @@ snapshots:
 
   escape-string-regexp@5.0.0: {}
 
-  eslint-config-prettier@10.1.8(eslint@10.16.0(supports-color@7.2.0)):
+  eslint-config-prettier@10.1.9(eslint@10.16.0(supports-color@7.2.0)):
     dependencies:
       eslint: 10.16.0(supports-color@7.2.0)
 
