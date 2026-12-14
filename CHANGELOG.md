@@ -1,3 +1,5 @@
+## [2.0.199](https://github.com/FRSource/FRS-hide-scrollbar/compare/v2.0.198...v2.0.199) (2026-12-14)
+
 ## [2.0.198](https://github.com/FRSource/FRS-hide-scrollbar/compare/v2.0.197...v2.0.198) (2026-12-14)
 
 ## [2.0.197](https://github.com/FRSource/FRS-hide-scrollbar/compare/v2.0.196...v2.0.197) (2026-12-09)
