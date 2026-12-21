@@ -46,7 +46,7 @@
   "devDependencies": {
     "@frsource/eslint-config": "1.86.8",
     "@frsource/prettier-config": "1.48.4",
-    "@frsource/semantic-release-config": "1.117.13",
+    "@frsource/semantic-release-config": "1.117.14",
     "cpy-cli": "7.0.0",
     "eslint": "10.16.0",
     "globals": "17.15.0",

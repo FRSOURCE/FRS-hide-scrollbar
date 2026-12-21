@@ -192,8 +192,8 @@ importers:
         specifier: 1.48.4
         version: 1.48.4(prettier@3.10.2)
       '@frsource/semantic-release-config':
-        specifier: 1.117.13
-        version: 1.117.13(semantic-release@25.0.9(supports-color@7.2.0)(typescript@6.0.3))(supports-color@7.2.0)
+        specifier: 1.117.14
+        version: 1.117.14(semantic-release@25.0.9(supports-color@7.2.0)(typescript@6.0.3))(supports-color@7.2.0)
       cpy-cli:
         specifier: 7.0.0
         version: 7.0.0
@@ -784,8 +784,8 @@ packages:
     peerDependencies:
       prettier: '>= 3'
 
-  '@frsource/semantic-release-config@1.117.13':
-    resolution: {integrity: sha512-HIQycM5qy54N9QXRYpTKVL+YK1IyjsvZ5bq+QgFNXK20+0IhGu2Hu4js61crItFgCNnGts4FTMI1+VdpgxDXmw==}
+  '@frsource/semantic-release-config@1.117.14':
+    resolution: {integrity: sha512-ImNT6Mc3y8yPgfcKcW0uszx/ytsOse1IdpVZu9Hr9lC0aHcRMtGUL/DMX7AJwrk3pKJPu4BM7Hmc/7zekBuBWg==}
     peerDependencies:
       semantic-release: '>= 24'
 
@@ -4761,7 +4761,7 @@ snapshots:
     dependencies:
       prettier: 3.10.2
 
-  '@frsource/semantic-release-config@1.117.13(semantic-release@25.0.9(supports-color@7.2.0)(typescript@6.0.3))(supports-color@7.2.0)':
+  '@frsource/semantic-release-config@1.117.14(semantic-release@25.0.9(supports-color@7.2.0)(typescript@6.0.3))(supports-color@7.2.0)':
     dependencies:
       '@semantic-release/changelog': 7.0.0(semantic-release@25.0.9(supports-color@7.2.0)(typescript@6.0.3))
       '@semantic-release/commit-analyzer': 13.0.1(semantic-release@25.0.9(supports-color@7.2.0)(typescript@6.0.3))(supports-color@7.2.0)
